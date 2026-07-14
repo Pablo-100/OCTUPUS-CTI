@@ -1,0 +1,24 @@
+# =============================================================================
+# Scan approfondi (sprint 2) — exécute les binaires Gitleaks/TruffleHog dans un
+# runner GitHub Actions (autorisé : runner managé, pas un conteneur qu'on gère,
+# pas un serveur always-on). Les résultats seront écrits dans Neon.
+#
+# STUB : non actif tant que l'endpoint d'ingestion du sprint 2 n'existe pas.
+# Déclenchement manuel uniquement pour l'instant.
+# =============================================================================
+name: scan-deep
+
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "0 */6 * * *"   # à activer au sprint 2
+
+jobs:
+  deep-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder
+        run: |
+          echo "Sprint 2 : installer gitleaks/trufflehog, tirer la file depuis"
+          echo "Neon, scanner, puis POST des findings vers /api/ingest."
+          echo "Secrets requis : DATABASE_URL, CRON_SECRET."
